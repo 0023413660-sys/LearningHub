@@ -1,0 +1,376 @@
+/* ===================================
+   TRANG LỊCH SỬ TẢI XUỐNG
+=================================== */
+
+.downloads-page {
+    width: 100%;
+    min-width: 0;
+    padding-bottom: 30px;
+}
+
+/* Banner */
+
+.downloads-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 32px;
+    margin-bottom: 24px;
+    border-radius: 18px;
+    color: white;
+    background: linear-gradient(
+        120deg,
+        #1e3a8a,
+        #2563eb,
+        #3b82f6
+    );
+}
+
+.downloads-banner i {
+    font-size: 32px;
+}
+
+.downloads-banner h1 {
+    font-size: 30px;
+    font-weight: 750;
+    margin: 12px 0;
+}
+
+.downloads-banner p {
+    color: #dbeafe;
+    margin-bottom: 0;
+}
+
+.downloads-banner .btn {
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.downloads-banner .btn i {
+    font-size: 15px;
+}
+
+/* Thống kê */
+
+.downloads-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.downloads-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 22px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 13px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.02);
+}
+
+.downloads-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    font-size: 24px;
+}
+
+.downloads-stat-icon.blue {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.downloads-stat-icon.green {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.downloads-stat-icon.orange {
+    background: #ffedd5;
+    color: #ea580c;
+}
+
+.downloads-stat-icon.purple {
+    background: #f3e8ff;
+    color: #9333ea;
+}
+
+.downloads-stat-card h3 {
+    font-size: 25px;
+    font-weight: 750;
+    color: #1e293b;
+    margin: 0 0 5px;
+}
+
+.downloads-stat-card p {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0;
+}
+
+/* Bộ lọc */
+
+.downloads-filter {
+    background: white;
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.downloads-filter h5 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 18px;
+}
+
+.downloads-filter-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.downloads-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 200px;
+    padding: 11px 15px;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    border-radius: 8px;
+    color: #64748b;
+}
+
+.downloads-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.downloads-filter-row select {
+    width: 180px;
+}
+
+/* Bảng dữ liệu */
+
+.downloads-table-card {
+    padding: 22px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
+
+.downloads-table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.downloads-table-heading h5 {
+    color: #1e293b;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.downloads-table-heading small {
+    color: #64748b;
+}
+
+.downloads-table {
+    margin-bottom: 0;
+}
+
+.downloads-table thead th {
+    padding: 15px 12px;
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.downloads-table tbody td {
+    padding: 17px 12px;
+    color: #475569;
+    font-size: 13px;
+    vertical-align: middle;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.downloads-table tbody tr:hover td {
+    background: #f8fafc;
+}
+
+/* Thông tin tài liệu */
+
+.downloads-document {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 230px;
+}
+
+.downloads-file-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #dbeafe;
+    color: #2563eb;
+    font-size: 22px;
+}
+
+.downloads-document strong {
+    display: block;
+    color: #1e293b;
+    font-size: 14px;
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+.downloads-document small {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.downloads-file-type {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 6px;
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Nút thao tác */
+
+.downloads-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.downloads-view-btn,
+.downloads-download-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.downloads-view-btn {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.downloads-view-btn:hover {
+    background: #bfdbfe;
+    color: #1d4ed8;
+}
+
+.downloads-download-btn {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.downloads-download-btn:hover {
+    background: #bbf7d0;
+}
+
+.downloads-download-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Không có dữ liệu */
+
+.downloads-empty,
+.downloads-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 350px;
+    padding: 25px;
+    gap: 15px;
+    color: #64748b;
+}
+
+.downloads-empty > i {
+    font-size: 65px;
+    color: #94a3b8;
+}
+
+.downloads-empty h4 {
+    color: #334155;
+    font-weight: 700;
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+
+    .downloads-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .downloads-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .downloads-banner {
+        padding: 22px;
+    }
+
+    .downloads-banner h1 {
+        font-size: 24px;
+    }
+
+    .downloads-filter-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .downloads-filter-row select {
+        width: 100%;
+    }
+
+    .downloads-table-card {
+        padding: 15px;
+    }
+
+}

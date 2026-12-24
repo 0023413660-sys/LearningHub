@@ -1,0 +1,433 @@
+/* ===================================
+   KHÓA HỌC CỦA TÔI
+=================================== */
+
+.my-courses-page {
+    width: 100%;
+    min-width: 0;
+    padding-bottom: 30px;
+}
+
+/* Banner */
+
+.my-courses-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 30px;
+    border-radius: 15px;
+    background: linear-gradient(
+        120deg,
+        #1e3a8a,
+        #2563eb,
+        #3b82f6
+    );
+    color: white;
+    margin-bottom: 25px;
+}
+
+.my-courses-banner .banner-icon {
+    font-size: 35px;
+}
+
+.my-courses-banner h1 {
+    font-size: 28px;
+    font-weight: 750;
+    margin: 15px 0 10px;
+}
+
+.my-courses-banner p {
+    color: #dbeafe;
+    margin: 0;
+}
+
+.my-courses-banner .btn {
+    color: #2563eb;
+    font-weight: 600;
+    white-space: nowrap;
+    border-radius: 8px;
+}
+
+/* Thống kê */
+
+.my-courses-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.my-course-stat {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.my-course-stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+.my-course-stat-icon.blue {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.my-course-stat-icon.orange {
+    background: #ffedd5;
+    color: #ea580c;
+}
+
+.my-course-stat-icon.green {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.my-course-stat-icon.purple {
+    background: #f3e8ff;
+    color: #9333ea;
+}
+
+.my-course-stat h3 {
+    font-size: 24px;
+    font-weight: 750;
+    color: #1e293b;
+    margin: 0 0 5px;
+}
+
+.my-course-stat span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* Bộ lọc */
+
+.my-courses-filter {
+    background: white;
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.my-courses-filter h5 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.my-courses-filter-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.my-courses-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+    padding: 11px 15px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.my-courses-search i {
+    color: #64748b;
+}
+
+.my-courses-search input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+.my-courses-filter-row select {
+    width: 190px;
+}
+
+.my-courses-filter-row .btn {
+    white-space: nowrap;
+}
+
+/* Danh sách */
+
+.my-courses-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.my-courses-section-header h5 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.my-courses-section-header span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.my-courses-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* Thẻ khóa học */
+
+.my-course-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.my-course-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+.my-course-cover {
+    position: relative;
+    height: 155px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        120deg,
+        #1e40af,
+        #3b82f6
+    );
+    color: white;
+}
+
+.my-course-cover > i {
+    font-size: 55px;
+}
+
+.my-course-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.my-course-badge.completed {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.my-course-badge.learning {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+.my-course-badge.not-started {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.my-course-body {
+    padding: 20px;
+}
+
+.my-course-subject {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.my-course-body h4 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 12px 0;
+}
+
+.my-course-description {
+    font-size: 13px;
+    color: #64748b;
+    line-height: 1.7;
+    min-height: 44px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+}
+
+.my-course-instructor {
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 18px;
+}
+
+/* Tiến độ học tập */
+
+.my-course-progress-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.my-course-progress-label strong {
+    color: #2563eb;
+}
+
+.my-course-progress {
+    height: 9px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.my-course-progress > div {
+    height: 100%;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.progress-learning {
+    background: #2563eb;
+}
+
+.progress-completed {
+    background: #16a34a;
+}
+
+.my-course-meta {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 12px;
+    color: #64748b;
+    margin: 15px 0;
+}
+
+.my-course-completed {
+    padding: 12px;
+    background: #f0fdf4;
+    color: #15803d;
+    font-size: 13px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.my-course-completed i {
+    color: #eab308;
+}
+
+/* Nút thao tác */
+
+.my-course-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.my-course-actions .btn:first-child {
+    flex: 1;
+}
+
+.my-course-actions .btn {
+    font-size: 13px;
+    border-radius: 7px;
+    padding: 10px 12px;
+}
+
+/* Không có dữ liệu */
+
+.my-courses-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background: white;
+    border: 1px dashed #cbd5e1;
+    border-radius: 14px;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.my-courses-empty > i {
+    font-size: 55px;
+    color: #94a3b8;
+}
+
+.my-courses-empty h4 {
+    color: #334155;
+    font-weight: 700;
+}
+
+.my-courses-empty p {
+    color: #64748b;
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+
+    .my-courses-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .my-courses-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .my-courses-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .my-courses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .my-courses-filter-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .my-courses-filter-row select {
+        width: 100%;
+    }
+
+    .my-course-stat {
+        padding: 12px;
+    }
+
+    .my-courses-section-header {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+}

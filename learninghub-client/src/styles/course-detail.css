@@ -1,0 +1,271 @@
+/* ===================================
+   CHI TIẾT KHÓA HỌC
+=================================== */
+
+.course-detail-page {
+    width: 100%;
+    min-width: 0;
+    padding-bottom: 30px;
+}
+
+.course-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.course-back:hover {
+    color: #1e40af;
+}
+
+/* Banner */
+
+.course-detail-banner {
+    padding: 35px;
+    border-radius: 18px;
+    color: white;
+    margin-bottom: 25px;
+    background: linear-gradient(
+        120deg,
+        #1e3a8a,
+        #2563eb,
+        #3b82f6
+    );
+}
+
+.course-detail-tag {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.18);
+    padding: 7px 13px;
+    border-radius: 7px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.course-detail-banner h1 {
+    font-size: 32px;
+    font-weight: 750;
+    margin-bottom: 15px;
+}
+
+.course-detail-banner p {
+    color: #dbeafe;
+    line-height: 1.7;
+}
+
+.course-banner-info {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.course-banner-info span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+/* Bố cục */
+
+.course-detail-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.course-detail-panel {
+    padding: 25px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    margin-bottom: 22px;
+}
+
+.course-detail-panel h5 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #1e293b;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.course-detail-panel h5 i {
+    color: #2563eb;
+}
+
+.course-detail-panel p {
+    color: #64748b;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* Danh sách bài học */
+
+.course-lesson-summary {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.course-lesson-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 0;
+    border-top: 1px solid #e2e8f0;
+}
+
+.course-lesson-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    background: #dbeafe;
+    color: #2563eb;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.course-lesson-title {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    gap: 6px;
+}
+
+.course-lesson-title strong {
+    color: #1e293b;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.course-lesson-title small {
+    color: #94a3b8;
+}
+
+.course-lesson-time {
+    font-size: 13px;
+    color: #64748b;
+    white-space: nowrap;
+}
+
+/* Thẻ đăng ký */
+
+.course-enroll-card {
+    overflow: hidden;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+}
+
+.course-enroll-cover {
+    height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        120deg,
+        #1e40af,
+        #2563eb,
+        #3b82f6
+    );
+    color: white;
+}
+
+.course-enroll-cover i {
+    font-size: 75px;
+}
+
+.course-enroll-body {
+    padding: 25px;
+}
+
+.course-enroll-body h2 {
+    font-size: 30px;
+    font-weight: 750;
+    color: #16a34a;
+    margin-bottom: 20px;
+}
+
+.course-enroll-body .btn {
+    padding: 12px;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.course-enroll-body h6 {
+    color: #1e293b;
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+.course-benefit {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.course-benefit i {
+    color: #2563eb;
+    font-size: 18px;
+}
+
+.course-detail-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+    gap: 15px;
+    color: #64748b;
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+
+    .course-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .course-detail-banner {
+        padding: 22px;
+    }
+
+    .course-detail-banner h1 {
+        font-size: 24px;
+    }
+
+    .course-banner-info {
+        gap: 15px;
+    }
+
+    .course-detail-panel {
+        padding: 16px;
+    }
+
+    .course-lesson-row {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+}

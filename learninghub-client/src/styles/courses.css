@@ -1,0 +1,366 @@
+/* ===================================
+   KHÓA HỌC TRỰC TUYẾN
+=================================== */
+
+.courses-page {
+    width: 100%;
+    min-width: 0;
+    padding-bottom: 30px;
+}
+
+/* Banner */
+
+.courses-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 32px;
+    border-radius: 18px;
+    margin-bottom: 24px;
+    color: white;
+    background: linear-gradient(
+        120deg,
+        #1e3a8a,
+        #2563eb,
+        #3b82f6
+    );
+}
+
+.courses-banner > div > i {
+    font-size: 38px;
+}
+
+.courses-banner h1 {
+    font-size: 30px;
+    font-weight: 750;
+    margin: 12px 0;
+}
+
+.courses-banner p {
+    color: #dbeafe;
+    margin: 0;
+}
+
+.courses-banner .btn {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+/* Thống kê */
+
+.courses-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.courses-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 13px;
+    padding: 22px;
+}
+
+.courses-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    font-size: 25px;
+}
+
+.courses-stat-icon.blue {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.courses-stat-icon.green {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.courses-stat-icon.purple {
+    background: #f3e8ff;
+    color: #9333ea;
+}
+
+.courses-stat-card h3 {
+    font-size: 26px;
+    font-weight: 750;
+    color: #1e293b;
+    margin: 0 0 5px;
+}
+
+.courses-stat-card p {
+    color: #64748b;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Bộ lọc */
+
+.courses-filter {
+    padding: 22px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.courses-filter h5 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 18px;
+}
+
+.courses-filter-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.courses-search {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 200px;
+    gap: 12px;
+    padding: 11px 15px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    color: #64748b;
+}
+
+.courses-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.courses-filter-row select {
+    width: 200px;
+}
+
+/* Tiêu đề danh sách */
+
+.courses-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.courses-heading h5 {
+    color: #1e293b;
+    font-weight: 700;
+    margin: 0;
+}
+
+.courses-heading small {
+    color: #64748b;
+}
+
+/* Danh sách khóa học */
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.online-course-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    transition: 0.25s;
+}
+
+.online-course-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Ảnh đại diện khóa học */
+
+.online-course-cover {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 180px;
+    background: linear-gradient(
+        120deg,
+        #1e40af,
+        #2563eb,
+        #3b82f6
+    );
+    color: white;
+}
+
+.online-course-cover > i {
+    font-size: 65px;
+}
+
+.online-course-free {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: #dcfce7;
+    color: #15803d;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Nội dung khóa học */
+
+.online-course-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 22px;
+}
+
+.online-course-subject {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.online-course-body h5 {
+    color: #1e293b;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+.online-course-description {
+    color: #64748b;
+    font-size: 14px;
+    min-height: 42px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+}
+
+.online-course-instructor {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #64748b;
+    font-size: 13px;
+    margin: auto 0 18px;
+    padding-top: 15px;
+}
+
+.online-course-stats {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px 0;
+    border-top: 1px solid #e2e8f0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.online-course-stats span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.online-course-body .btn {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+/* Trạng thái rỗng và loading */
+
+.courses-empty,
+.courses-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 350px;
+    gap: 15px;
+    padding: 25px;
+    color: #64748b;
+}
+
+.courses-empty {
+    background: white;
+    border: 1px dashed #cbd5e1;
+    border-radius: 15px;
+}
+
+.courses-empty > i {
+    font-size: 65px;
+    color: #94a3b8;
+}
+
+.courses-empty h4 {
+    color: #334155;
+    font-weight: 700;
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+
+    .courses-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .courses-grid,
+    .courses-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .courses-banner {
+        padding: 22px;
+    }
+
+    .courses-banner h1 {
+        font-size: 24px;
+    }
+
+    .courses-filter-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .courses-filter-row select {
+        width: 100%;
+    }
+
+}

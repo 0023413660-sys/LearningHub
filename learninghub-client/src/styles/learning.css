@@ -1,0 +1,348 @@
+/* ===================================
+   GIAO DIỆN HỌC TRỰC TUYẾN
+=================================== */
+
+.learning-page {
+    width: 100%;
+    min-width: 0;
+    padding-bottom: 30px;
+}
+
+.learning-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+/* Banner */
+
+.learning-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+    border-radius: 16px;
+    background: linear-gradient(
+        120deg,
+        #1e3a8a,
+        #2563eb,
+        #3b82f6
+    );
+    color: white;
+    margin-bottom: 25px;
+}
+
+.learning-banner h1 {
+    font-size: 27px;
+    font-weight: 750;
+    margin: 12px 0;
+}
+
+.learning-banner p {
+    color: #dbeafe;
+    margin-bottom: 0;
+}
+
+.learning-banner small {
+    color: #dbeafe;
+}
+
+/* Tiến độ */
+
+.learning-progress {
+    width: 300px;
+    flex-shrink: 0;
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+}
+
+.learning-progress-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.learning-progress-track {
+    height: 12px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.25);
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.learning-progress-fill {
+    height: 100%;
+    border-radius: 20px;
+    background: #4ade80;
+    transition: width 0.3s ease;
+}
+
+/* Bố cục */
+
+.learning-grid {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 2.2fr)
+        minmax(280px, 1fr);
+    gap: 22px;
+    align-items: start;
+}
+
+.learning-main {
+    min-width: 0;
+}
+
+/* Video */
+
+.learning-video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #0f172a;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.learning-video iframe,
+.learning-video video {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+.learning-no-video {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.learning-no-video i {
+    font-size: 75px;
+    color: #60a5fa;
+    margin-bottom: 20px;
+}
+
+.learning-no-video p {
+    color: #94a3b8;
+}
+
+/* Thông tin bài học */
+
+.learning-panel {
+    background: white;
+    padding: 24px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 20px;
+}
+
+.learning-panel h5 {
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.learning-panel h5 i {
+    color: #2563eb;
+}
+
+.learning-lesson-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.learning-lesson-header h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 10px 0;
+    color: #1e293b;
+}
+
+.learning-lesson-header small {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.learning-controls {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.learning-controls .btn {
+    padding: 10px 16px;
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+.learning-description {
+    color: #64748b;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    margin-bottom: 0;
+}
+
+/* Danh sách bài học */
+
+.learning-sidebar {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.learning-sidebar-header {
+    padding: 22px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.learning-sidebar-header h5 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.learning-sidebar-header small {
+    color: #64748b;
+}
+
+.learning-lesson-list {
+    max-height: 650px;
+    overflow-y: auto;
+}
+
+.learning-lesson-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 20px 15px;
+    text-align: left;
+    background: white;
+    border: none;
+    border-bottom: 1px solid #f1f5f9;
+    cursor: pointer;
+}
+
+.learning-lesson-item:hover {
+    background: #f8fafc;
+}
+
+.learning-lesson-item.active {
+    background: #dbeafe;
+    box-shadow: inset 4px 0 #2563eb;
+}
+
+.learning-lesson-status {
+    color: #64748b;
+    font-size: 23px;
+    flex-shrink: 0;
+}
+
+.learning-lesson-status.completed {
+    color: #16a34a;
+}
+
+.learning-lesson-item.active
+.learning-lesson-status:not(.completed) {
+    color: #2563eb;
+}
+
+.learning-lesson-info {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.learning-lesson-info strong {
+    font-size: 14px;
+    color: #1e293b;
+    overflow-wrap: anywhere;
+}
+
+.learning-lesson-info small {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.learning-congratulations {
+    padding: 25px;
+    text-align: center;
+    background: #f0fdf4;
+    color: #15803d;
+}
+
+.learning-congratulations i {
+    font-size: 40px;
+    color: #eab308;
+}
+
+.learning-congratulations h6 {
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.learning-congratulations p {
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.learning-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+    gap: 15px;
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .learning-banner {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px;
+    }
+
+    .learning-banner h1 {
+        font-size: 22px;
+    }
+
+    .learning-progress {
+        width: 100%;
+    }
+
+    .learning-panel {
+        padding: 16px;
+    }
+
+    .learning-controls .btn {
+        flex: 1;
+    }
+
+}

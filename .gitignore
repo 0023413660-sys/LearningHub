@@ -1,0 +1,17 @@
+node_modules/
+dist/
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.zip
+*.bak
+*.mdf
+*.ldf
+.env
+.env.*
+appsettings*.json
+wwwroot/uploads/
+LearningHub.sql
